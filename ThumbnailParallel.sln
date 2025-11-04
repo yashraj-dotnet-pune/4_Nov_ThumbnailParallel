@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ThumbnailParallel", "ThumbnailParallel\ThumbnailParallel.csproj", "{426035A3-FE3C-446D-AB50-4A7BC48B3642}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{426035A3-FE3C-446D-AB50-4A7BC48B3642}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{426035A3-FE3C-446D-AB50-4A7BC48B3642}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{426035A3-FE3C-446D-AB50-4A7BC48B3642}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{426035A3-FE3C-446D-AB50-4A7BC48B3642}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {045A7BDF-E4B7-4D33-AD92-CC1D801BF71A}
+	EndGlobalSection
+EndGlobal
